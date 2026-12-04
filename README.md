@@ -9,8 +9,8 @@ Me interesa resolver problemas de negocio con datos: desde limpiar y validar las
 
 | Proyecto | Qué demuestra |
 | :-- | :-- |
-| Segmentación de clientes RFM | Pipeline en Python con capas bronce, plata y oro; segmentación por recencia, frecuencia y valor monetario; afinidad de productos y visualización de resultados. |
-| Automatización de reportes comerciales | Prototipo de práctica profesional para consolidar datos, validar entradas y generar indicadores de ventas. No se desplegó en producción. |
+| [Segmentación de clientes RFM](https://github.com/Andresmaro22/SEGMENTACION_RFM) | Pipeline en Python con capas bronce, plata y oro; segmentación por recencia, frecuencia y valor monetario; afinidad de productos y visualización de resultados. |
+| [Automatización de reportes comerciales](https://github.com/Andresmaro22/automatizacion-reportes-demo) | Demo reproducible en Python con datos ficticios. Muestra validación, deduplicación y agregación de ventas por período y canal. |
 
 ## Herramientas
 
